@@ -1,0 +1,99 @@
+2026-03-19 19:35:13,533 INFO: 127.0.0.1 - - [19/Mar/2026 19:35:13] "GET /security/register HTTP/1.1" 200 -
+2026-03-19 19:35:13,660 INFO: 127.0.0.1 - - [19/Mar/2026 19:35:13] "GET /security/register HTTP/1.1" 200 -
+2026-03-19 19:35:37,891 DEBUG: Registro exitoso: esteban@gmail.com
+2026-03-19 19:35:37,892 INFO: 127.0.0.1 - - [19/Mar/2026 19:35:37] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-19 19:35:37,913 INFO: 127.0.0.1 - - [19/Mar/2026 19:35:37] "GET /security/login HTTP/1.1" 200 -
+2026-03-19 19:35:54,815 WARNING: acceso fallido: esteban@gmail.com
+2026-03-19 19:35:54,818 INFO: 127.0.0.1 - - [19/Mar/2026 19:35:54] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-19 19:35:54,835 INFO: 127.0.0.1 - - [19/Mar/2026 19:35:54] "GET /security/login HTTP/1.1" 200 -
+2026-03-19 19:36:23,788 DEBUG: Acceso exitoso: ID 7 - paola@correo.com
+2026-03-19 19:36:23,790 INFO: 127.0.0.1 - - [19/Mar/2026 19:36:23] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-19 19:36:23,822 INFO: 127.0.0.1 - - [19/Mar/2026 19:36:23] "GET /profile HTTP/1.1" 200 -
+2026-03-19 19:36:42,085 DEBUG: Inicio sistema
+2026-03-19 19:36:42,092 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-03-19 19:36:42,098 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'>
+2026-03-19 19:36:42,107 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'>
+2026-03-19 19:36:42,110 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'>
+2026-03-19 19:36:42,110 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'>
+2026-03-19 19:36:42,112 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'>
+2026-03-19 19:36:42,112 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'>
+2026-03-19 19:36:42,114 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'>
+2026-03-19 19:36:42,120 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'>
+2026-03-19 19:36:42,276 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-19 19:36:42,276 INFO: [33mPress CTRL+C to quit[0m
+2026-03-19 19:36:42,279 INFO:  * Restarting with stat
+2026-03-19 19:36:44,340 DEBUG: Inicio sistema
+2026-03-19 19:36:44,350 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-03-19 19:36:44,356 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'>
+2026-03-19 19:36:44,368 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'>
+2026-03-19 19:36:44,371 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'>
+2026-03-19 19:36:44,372 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'>
+2026-03-19 19:36:44,374 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'>
+2026-03-19 19:36:44,374 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'>
+2026-03-19 19:36:44,376 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'>
+2026-03-19 19:36:44,383 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'>
+2026-03-19 19:36:44,524 WARNING:  * Debugger is active!
+2026-03-19 19:36:44,529 INFO:  * Debugger PIN: 698-745-590
+2026-03-19 19:38:13,697 INFO: 127.0.0.1 - - [19/Mar/2026 19:38:13] "[32mGET /profile HTTP/1.1[0m" 302 -
+2026-03-19 19:38:13,926 INFO: 127.0.0.1 - - [19/Mar/2026 19:38:13] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-19 19:38:18,617 DEBUG: Inicio sistema
+2026-03-19 19:38:18,626 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-03-19 19:38:18,631 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'>
+2026-03-19 19:38:18,639 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'>
+2026-03-19 19:38:18,642 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'>
+2026-03-19 19:38:18,642 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'>
+2026-03-19 19:38:18,644 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'>
+2026-03-19 19:38:18,644 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'>
+2026-03-19 19:38:18,646 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'>
+2026-03-19 19:38:18,651 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'>
+2026-03-19 19:38:18,810 INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-19 19:38:18,811 INFO: [33mPress CTRL+C to quit[0m
+2026-03-19 19:38:18,813 INFO:  * Restarting with stat
+2026-03-19 19:38:20,665 DEBUG: Inicio sistema
+2026-03-19 19:38:20,672 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-03-19 19:38:20,677 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'>
+2026-03-19 19:38:20,685 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'>
+2026-03-19 19:38:20,688 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'>
+2026-03-19 19:38:20,688 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'>
+2026-03-19 19:38:20,690 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'>
+2026-03-19 19:38:20,691 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'>
+2026-03-19 19:38:20,693 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'>
+2026-03-19 19:38:20,698 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'>
+2026-03-19 19:38:20,834 WARNING:  * Debugger is active!
+2026-03-19 19:38:20,839 INFO:  * Debugger PIN: 698-745-590
+2026-03-19 19:38:25,999 INFO: 127.0.0.1 - - [19/Mar/2026 19:38:25] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-19 19:38:39,326 INFO: 127.0.0.1 - - [19/Mar/2026 19:38:39] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-19 19:38:40,220 INFO: 127.0.0.1 - - [19/Mar/2026 19:38:40] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-19 19:38:40,469 INFO: 127.0.0.1 - - [19/Mar/2026 19:38:40] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-19 19:38:46,306 INFO: 127.0.0.1 - - [19/Mar/2026 19:38:46] "GET / HTTP/1.1" 200 -
+2026-03-19 19:38:56,137 INFO: 127.0.0.1 - - [19/Mar/2026 19:38:56] "GET / HTTP/1.1" 200 -
+2026-03-19 19:43:50,520 INFO:  * Detected change in 'C:\\Users\\paola_pzeirtl\\Documents\\PROYECTOS\\flask_auth_app\\project\\auth.py', reloading
+2026-03-19 19:43:50,780 INFO:  * Restarting with stat
+2026-03-19 19:43:52,782 DEBUG: Inicio sistema
+2026-03-19 19:43:52,789 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-03-19 19:43:52,795 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'>
+2026-03-19 19:43:52,804 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'>
+2026-03-19 19:43:52,806 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'>
+2026-03-19 19:43:52,807 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'>
+2026-03-19 19:43:52,809 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'>
+2026-03-19 19:43:52,809 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'>
+2026-03-19 19:43:52,812 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'>
+2026-03-19 19:43:52,819 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'>
+2026-03-19 19:43:53,011 WARNING:  * Debugger is active!
+2026-03-19 19:43:53,016 INFO:  * Debugger PIN: 698-745-590
+2026-03-19 19:44:15,631 INFO:  * Detected change in 'C:\\Users\\paola_pzeirtl\\Documents\\PROYECTOS\\flask_auth_app\\project\\auth.py', reloading
+2026-03-19 19:44:15,908 INFO:  * Restarting with stat
+2026-03-19 19:44:17,952 DEBUG: Inicio sistema
+2026-03-19 19:44:17,961 DEBUG: registered 'bcrypt' handler: <class 'passlib.handlers.bcrypt.bcrypt'>
+2026-03-19 19:44:17,967 DEBUG: registered 'argon2' handler: <class 'passlib.handlers.argon2.argon2'>
+2026-03-19 19:44:17,977 DEBUG: registered 'des_crypt' handler: <class 'passlib.handlers.des_crypt.des_crypt'>
+2026-03-19 19:44:17,980 DEBUG: registered 'pbkdf2_sha256' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha256'>
+2026-03-19 19:44:17,981 DEBUG: registered 'pbkdf2_sha512' handler: <class 'passlib.handlers.pbkdf2.pbkdf2_sha512'>
+2026-03-19 19:44:17,983 DEBUG: registered 'sha256_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha256_crypt'>
+2026-03-19 19:44:17,983 DEBUG: registered 'sha512_crypt' handler: <class 'passlib.handlers.sha2_crypt.sha512_crypt'>
+2026-03-19 19:44:17,985 DEBUG: registered 'plaintext' handler: <class 'passlib.handlers.misc.plaintext'>
+2026-03-19 19:44:17,991 DEBUG: registered 'hex_md5' handler: <class 'passlib.handlers.digests.hex_md5'>
+2026-03-19 19:44:18,153 WARNING:  * Debugger is active!
+2026-03-19 19:44:18,158 INFO:  * Debugger PIN: 698-745-590
